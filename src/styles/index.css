@@ -9,3 +9,20 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+.navbar-blur {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.navbar input::placeholder {
+    color: #555;
+}
+.navbar-icons a i,
+.navbar-blur .bi-list {
+  color: white !important;
+}
+body{
+    background-color: darkgrey;
+}

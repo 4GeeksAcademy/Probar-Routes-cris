@@ -1,0 +1,112 @@
+{
+  "productos": [
+    {
+      "id": "M001",
+      "nombre": "Chaqueta Impermeable Explorer",
+      "descripcion": "Chaqueta ligera con capucha ajustable, perfecta para climas variables. Material resistente al agua y cortavientos.",
+      "marca": "AventuraTotal",
+      "precio": 79.99,
+      "foto": "https://picsum.photos/id/1018/300/400",
+      "genero": "masculino"
+    },
+    {
+      "id": "M002",
+      "nombre": "Pantalón Chino Slim Fit",
+      "descripcion": "Pantalón chino moderno de corte ajustado, ideal para un look casual o semi-formal. Tejido elástico para mayor comodidad.",
+      "marca": "EstiloUrbano",
+      "precio": 49.50,
+      "foto": "https://picsum.photos/id/160/300/400",
+      "genero": "masculino"
+    },
+    {
+      "id": "M003",
+      "nombre": "Reloj Clásico de Cuero",
+      "descripcion": "Reloj de pulsera con esfera minimalista y correa de cuero genuino. Resistencia al agua 5 ATM.",
+      "marca": "TiempoPreciso",
+      "precio": 125.00,
+      "foto": "https://picsum.photos/id/15/300/400",
+      "genero": "masculino"
+    },
+    {
+      "id": "M004",
+      "nombre": "Gafas de Sol Polarizadas",
+      "descripcion": "Montura de acetato robusta con lentes polarizadas de protección UV400. Diseño deportivo y elegante.",
+      "marca": "VisionPro",
+      "precio": 35.90,
+      "foto": "https://picsum.photos/id/178/300/400",
+      "genero": "masculino"
+    },
+    {
+      "id": "M005",
+      "nombre": "Sudadera con Capucha Gris",
+      "descripcion": "Sudadera de felpa con interior afelpado, bolsillo canguro y capucha con cordón. Básica y cómoda.",
+      "marca": "ComfyWear",
+      "precio": 32.00,
+      "foto": "https://picsum.photos/id/214/300/400",
+      "genero": "masculino"
+    },
+    {
+      "id": "M006",
+      "nombre": "Set de Tres Pares de Calcetines",
+      "descripcion": "Pack de tres pares de calcetines invisibles de algodón con refuerzo en talón y puntera. Transpirables.",
+      "marca": "PiesLigeros",
+      "precio": 15.99,
+      "foto": "https://picsum.photos/id/1011/300/400",
+      "genero": "masculino"
+    },
+    {
+      "id": "F007",
+      "nombre": "Blusa de Seda Estampada",
+      "descripcion": "Blusa elegante de manga larga con un delicado estampado abstracto. Tela de tacto suave y caída fluida.",
+      "marca": "ModaEterna",
+      "precio": 55.75,
+      "foto": "https://picsum.photos/id/1025/300/400",
+      "genero": "femenino"
+    },
+    {
+      "id": "F008",
+      "nombre": "Falda Midi Plisada",
+      "descripcion": "Falda de largo medio con pliegues definidos y cintura elástica. Versátil para oficina o salidas.",
+      "marca": "TendenciaTotal",
+      "precio": 42.99,
+      "foto": "https://picsum.photos/id/1005/300/400",
+      "genero": "femenino"
+    },
+    {
+      "id": "F009",
+      "nombre": "Bolso Bandolera de Piel",
+      "descripcion": "Bolso pequeño de piel sintética con correa ajustable y múltiples compartimentos interiores. Cierre de cremallera.",
+      "marca": "AccesoriosChic",
+      "precio": 68.00,
+      "foto": "https://picsum.photos/id/194/300/400",
+      "genero": "femenino"
+    },
+    {
+      "id": "F010",
+      "nombre": "Pendientes de Aro Dorados",
+      "descripcion": "Par de pendientes de aro medianos con acabado en oro de 18K. Ligeros y cierres seguros.",
+      "marca": "JoyaFina",
+      "precio": 29.90,
+      "foto": "https://picsum.photos/id/250/300/400",
+      "genero": "femenino"
+    },
+    {
+      "id": "F011",
+      "nombre": "Zapatos de Tacón Clásicos Negros",
+      "descripcion": "Zapatos de salón con tacón de 7 cm y punta fina. Piel sintética de alta calidad, perfectos para cualquier ocasión formal.",
+      "marca": "CalzadoElite",
+      "precio": 75.50,
+      "foto": "https://picsum.photos/id/238/300/400",
+      "genero": "femenino"
+    },
+    {
+      "id": "F012",
+      "nombre": "Bufanda de Lana Suave",
+      "descripcion": "Bufanda extra grande y gruesa, ideal para el invierno. Tejido de mezcla de lana supersuave.",
+      "marca": "AbrigoCalido",
+      "precio": 24.95,
+      "foto": "https://picsum.photos/id/40/300/400",
+      "genero": "femenino"
+    }
+  ]
+}
